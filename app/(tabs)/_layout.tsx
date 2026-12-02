@@ -3,7 +3,6 @@ import { Link, Tabs } from 'expo-router';
 import { HeaderButton } from '../../components/HeaderButton';
 import { TabBarIcon } from '../../components/TabBarIcon';
 
-
 export default function TabLayout() {
   return (
     <Tabs
@@ -11,7 +10,7 @@ export default function TabLayout() {
         tabBarActiveTintColor: 'black',
       }}>
       <Tabs.Screen
-        name="index"
+        name="home"
         options={{
           tabBarLabel: 'Inicio',
           headerTitle: 'Code Shark', // Nome do app superior
@@ -24,7 +23,7 @@ export default function TabLayout() {
         }}
       />
 
-<Tabs.Screen
+      <Tabs.Screen
         name="relatorio"
         options={{
           title: 'relatorio',
@@ -39,12 +38,6 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <TabBarIcon name="person-outline" color={color as string} />,
         }}
       />
-
-      
-
-
-
     </Tabs>
-    
   );
 }
