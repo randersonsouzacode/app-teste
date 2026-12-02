@@ -16,7 +16,7 @@ export default function Home() {
 
   return (
     <View className="flex-1 justify-center p-6 gap-3 " >
-      <Text className="mb-4 text-3xl font-bold justify-center items-center" >Code Shark 🦈</Text>
+      <Text className="mb-4 text-3xl font-bold justify-center items-center text-center" > Code Shark 🦈</Text>
 
       <TextInput
         value={email}
