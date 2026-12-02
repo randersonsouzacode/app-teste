@@ -13,7 +13,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          tabBarLabel: 'Home',
+          tabBarLabel: 'Inicio',
           headerTitle: 'Code Shark', // Nome do app superior
           tabBarIcon: ({ color }) => <TabBarIcon name="home-outline" color={color as string} />,
           headerRight: () => (
@@ -23,6 +23,15 @@ export default function TabLayout() {
           ),
         }}
       />
+
+<Tabs.Screen
+        name="relatorio"
+        options={{
+          title: 'relatorio',
+          tabBarIcon: ({ color }) => <TabBarIcon name="person-outline" color={color as string} />,
+        }}
+      />
+
       <Tabs.Screen
         name="two"
         options={{
@@ -30,6 +39,12 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <TabBarIcon name="person-outline" color={color as string} />,
         }}
       />
+
+      
+
+
+
     </Tabs>
+    
   );
 }
