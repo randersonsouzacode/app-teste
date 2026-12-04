@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { View, Text, TextInput, Pressable, Alert } from 'react-native';
+import { View, Text, TextInput, Pressable, Alert, TouchableOpacity } from 'react-native';
 import { Link } from 'expo-router';
 
 export default function Home() {
@@ -26,12 +26,12 @@ export default function Home() {
       </Pressable>
 
       <Link href="/idade" asChild>
-  <Pressable className="self-center">
-    <Text className="text-lg font-bold text-purple-600">
-      Testar verificador de idade
-    </Text>
-  </Pressable>
-</Link>
+        <TouchableOpacity className="self-center mt-2 rounded-xl bg-purple-600 p-4 activeOpacity={0.7}">
+          <Text className="text-lg font-bold text-white">Testar verificador de idade</Text>
+        </TouchableOpacity>
+
+        
+      </Link>
     </View>
   );
 }
