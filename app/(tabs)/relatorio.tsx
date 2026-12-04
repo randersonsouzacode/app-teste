@@ -6,6 +6,8 @@ import { ScreenContent } from '@/components/ScreenContent';
 
 export default function Home() {
   return (
+
+    
     <>
       <Stack.Screen options={{ title: 'Relatorio' }} />
       <View style={styles.container}>

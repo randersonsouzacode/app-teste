@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { View, Text, TextInput, Pressable, Alert } from 'react-native';
+import { Link } from 'expo-router';
 
 export default function Home() {
   const [email, setEmail] = useState('');
@@ -15,29 +16,22 @@ export default function Home() {
   }
 
   return (
-    <View className="flex-1 justify-center p-6 gap-3 " >
-      <Text className="mb-4 text-3xl font-bold justify-center items-center text-center" > Code Shark 🦈</Text>
-
-      <TextInput
-        value={email}
-        onChangeText={setEmail}
-        placeholder="Email"
-        keyboardType="email-address"
-        autoCapitalize="none"
-        className="rounded-xl border border-gray-300 px-4 py-3"
-      />
-
-      <TextInput
-        value={senha}
-        onChangeText={setSenha}
-        placeholder="Senha"
-        secureTextEntry
-        className="rounded-xl border border-gray-300 px-4 py-3"
-      />
-
-      <Pressable onPress={entrar} className="mt-2 rounded-xl bg-black py-4 active:opacity-80">
-        <Text className="text-center font-bold text-white">Entrar</Text>
+    <View className="flex-1 justify-center gap-3 p-6 text-center">
+      <Text className="mb-4 items-center justify-center text-center text-3xl font-bold">
+        {' '}
+        Bem vindo🦈
+      </Text>
+      <Pressable onPress={entrar} className="mt-2 rounded-xl bg-blue-800 py-4 active:opacity-80">
+        <Text className="text-center font-bold text-white ">Entrar</Text>
       </Pressable>
+
+      <Link href="/idade" asChild>
+  <Pressable className="self-center">
+    <Text className="text-lg font-bold text-purple-600">
+      Testar verificador de idade
+    </Text>
+  </Pressable>
+</Link>
     </View>
   );
 }
